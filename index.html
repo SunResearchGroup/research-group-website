@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Research Group | [Group Name]</title>
+  <meta name="description" content="Homepage for [Group Name], featuring research, team members, publications, and contact information.">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    body {
+      margin: 0; color: #182536; background: #f6f8fb;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+      font-size: 1rem; line-height: 1.65; overflow-wrap: anywhere;
+    }
+    a { color: #1265a8; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .topbar, footer { background: #12324a; color: #fff; }
+    .nav-wrap, .container {
+      width: 100%; max-width: 1100px; margin: 0 auto;
+      padding-left: 1.15rem; padding-right: 1.15rem;
+    }
+    .nav-wrap {
+      display: flex; flex-wrap: wrap; align-items: center;
+      justify-content: space-between; gap: .6rem 1rem;
+      padding-top: .75rem; padding-bottom: .75rem;
+    }
+    .brand { color: #fff; font-weight: 750; }
+    nav { display: flex; flex-wrap: wrap; gap: .25rem; }
+    nav a { color: #e4edf5; display: inline-flex; align-items: center; min-height: 44px; padding: .35rem .55rem; }
+    .hero { background: linear-gradient(135deg, #e9f3fa, #f6f8fb 68%); border-bottom: 1px solid #dce6ee; }
+    .hero-inner { padding-top: 3.2rem; padding-bottom: 3.2rem; }
+    .eyebrow { color: #1265a8; letter-spacing: .08em; font-weight: 700; }
+    h1 { margin: .35rem 0 .7rem; color: #12324a; font-size: clamp(2rem, 7vw, 3.25rem); line-height: 1.15; }
+    .hero p { max-width: 760px; font-size: clamp(1.05rem, 3vw, 1.2rem); color: #405568; }
+    .actions { display: flex; flex-wrap: wrap; gap: .7rem; margin-top: 1.3rem; }
+    .button { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: .65rem 1rem; border-radius: .45rem; background: #1265a8; color: #fff; font-weight: 700; }
+    .button.secondary { color: #12324a; background: #fff; border: 1px solid #cbd8e2; }
+    main { padding-top: 1.5rem; padding-bottom: 2.5rem; }
+    section { scroll-margin-top: 1rem; margin: 1.25rem 0; }
+    .panel { background: #fff; border: 1px solid #e0e7ed; border-radius: .8rem; padding: 1.2rem; box-shadow: 0 3px 14px rgba(18, 50, 74, .04); }
+    h2 { color: #12324a; font-size: clamp(1.35rem, 4vw, 1.75rem); margin: 0 0 .75rem; }
+    h3 { color: #183d58; margin: 0 0 .45rem; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 1rem; }
+    .card { min-width: 0; padding: 1rem; border-radius: .65rem; background: #f7fafc; border: 1px solid #e3ebf1; }
+    .tag { display: inline-block; margin: .2rem .25rem .2rem 0; padding: .15rem .55rem; border-radius: 999px; background: #e7f1f8; color: #205675; font-size: .9rem; }
+    ul { padding-left: 1.25rem; }
+    li + li { margin-top: .45rem; }
+    .muted { color: #607181; }
+    footer { padding: 1.35rem 0; color: #dce8f0; }
+    footer a { color: #fff; }
+    @media (min-width: 768px) {
+      .hero-inner { padding-top: 4.4rem; padding-bottom: 4.4rem; }
+      main { padding-top: 2rem; }
+      .panel { padding: 1.5rem; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="nav-wrap">
+      <a class="brand" href="#top">[Group Name]</a>
+      <nav aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#research">Research</a>
+        <a href="#people">People</a>
+        <a href="#publications">Publications</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="hero" id="top">
+    <div class="container hero-inner">
+      <div class="eyebrow">Research Group · [University / Institute]</div>
+      <h1>[Research Group Name]</h1>
+      <p>We investigate important questions in [core research area]. Through rigorous research, open collaboration, and continued innovation, we aim to advance knowledge and train the next generation of researchers.</p>
+      <div class="actions">
+        <a class="button" href="#research">Explore Our Research</a>
+        <a class="button secondary" href="#contact">Get in Touch</a>
+      </div>
+    </div>
+  </div>
+
+  <main class="container">
+    <section id="about" class="panel">
+      <h2>About the Group</h2>
+      <p>Welcome to the homepage of <strong>[Research Group Name]</strong>. Based at [department / institute], our group is led by [Principal Investigator]. We study [research topic] and value interdisciplinary collaboration, reproducible research, and a welcoming, supportive academic environment.</p>
+      <p class="muted">Replace bracketed text with your group’s verified information, and remove any sections that do not apply.</p>
+    </section>
+
+    <section id="research" class="panel">
+      <h2>Research Areas</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Area 1 · [Research Topic]</h3>
+          <p>Describe the questions this area addresses, the approaches used, and its potential contribution.</p>
+          <span class="tag">[Keyword]</span><span class="tag">[Method]</span>
+        </article>
+        <article class="card">
+          <h3>Area 2 · [Research Topic]</h3>
+          <p>Summarize the group’s focus in this area and its connections to other disciplines.</p>
+          <span class="tag">[Keyword]</span><span class="tag">[Application]</span>
+        </article>
+        <article class="card">
+          <h3>Area 3 · [Research Topic]</h3>
+          <p>Briefly introduce the research question, current work, or long-term goal.</p>
+          <span class="tag">[Keyword]</span><span class="tag">[Collaboration]</span>
+        </article>
+      </div>
+    </section>
+
+    <section id="people" class="panel">
+      <h2>People</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>[Principal Investigator Name]</h3>
+          <p><strong>Principal Investigator · [Title]</strong></p>
+          <p class="muted">Interests: [Research interests]<br>Email: [Public contact email]</p>
+        </article>
+        <article class="card">
+          <h3>[Member Name]</h3>
+          <p><strong>[Postdoctoral Fellow / PhD Student / Master's Student / Research Assistant]</strong></p>
+          <p class="muted">Research area: [Research area]</p>
+        </article>
+        <article class="card">
+          <h3>[Member Name]</h3>
+          <p><strong>[Postdoctoral Fellow / PhD Student / Master's Student / Research Assistant]</strong></p>
+          <p class="muted">Research area: [Research area]</p>
+        </article>
+      </div>
+      <p class="muted">Duplicate a member card as needed. Obtain permission before publishing personal information.</p>
+    </section>
+
+    <section id="publications" class="panel">
+      <h2>Selected Publications</h2>
+      <ul>
+        <li>[Authors]. “[Article title].” <em>[Journal / Conference]</em>, [Year]. <a href="#publications">Paper / DOI</a></li>
+        <li>[Authors]. “[Article title].” <em>[Journal / Conference]</em>, [Year]. <a href="#publications">Paper / DOI</a></li>
+        <li>[Authors]. “[Article title].” <em>[Journal / Conference]</em>, [Year]. <a href="#publications">Paper / DOI</a></li>
+      </ul>
+      <p class="muted">Replace these examples with verified publication details and working links.</p>
+    </section>
+
+    <section id="news" class="panel">
+      <h2>News</h2>
+      <ul>
+        <li><strong>[Date]</strong> · [Conference, publication, project update, or group announcement]</li>
+        <li><strong>[Date]</strong> · [Conference, publication, project update, or group announcement]</li>
+        <li><strong>[Date]</strong> · [Conference, publication, project update, or group announcement]</li>
+      </ul>
+    </section>
+
+    <section id="contact" class="panel">
+      <h2>Contact</h2>
+      <p><strong>Address:</strong> [University / Institute, Department, Office Address]</p>
+      <p><strong>Email:</strong> <a href="mailto:your-email@example.edu">your-email@example.edu</a></p>
+      <p><strong>Prospective students and collaborators:</strong> We welcome inquiries from people interested in [research area]. Add application guidance, open positions, or collaboration details as appropriate.</p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>© [Year] [Research Group Name] · [University / Institute]</p>
+      <p>Hosted with GitHub Pages. Configure deployment settings for your repository.</p>
+    </div>
+  </footer>
+</body>
+</html>
